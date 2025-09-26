@@ -1,0 +1,5 @@
+{
+  "name": "Queue Factor Visualizer",
+  "description": "An interactive educational tool that visualizes how computational tasks are queued, scheduled, and processed in neural networks by CPUs and GPUs, making complex machine learning concepts accessible.",
+  "requestFramePermissions": []
+}
